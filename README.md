@@ -1,0 +1,1 @@
+# NextJS-Infinity-Scale-Best-Practice
